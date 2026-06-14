@@ -1,0 +1,294 @@
+[01:12:50.724] === STARTING ZEUS NETWORK DIAGNOSTIC ===
+[01:12:57.163] Wi-Fi SSID Verified: Zeus_Car
+[01:12:57.163] Sampling 100 iterations (~20 seconds)...
+[01:12:57.174] [Ping] OK: 9.9ms
+[01:12:58.198] [Stream] FAIL: timed out (Sequence 1)
+[01:12:58.588] [Ping] OK: 187.0ms
+[01:12:59.165] [Stream] OK: Data fetched in 576.8ms
+[01:12:59.528] [Ping] OK: 162.0ms
+[01:13:01.123] [Stream] FAIL: timed out (Sequence 1)
+[01:13:02.262] [Ping] OK: 937.0ms
+[01:13:03.652] [Stream] FAIL: timed out (Sequence 2)
+[01:13:04.076] [Ping] OK: 222.0ms
+[01:13:05.331] [Stream] FAIL: timed out (Sequence 3)
+[01:13:06.320] [Ping] OK: 786.0ms
+[01:13:07.329] [Stream] FAIL: timed out (Sequence 4)
+[01:13:07.329] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:13:07.978] [Ping] OK: 447.0ms
+[01:13:09.248] [Stream] FAIL: timed out (Sequence 5)
+[01:13:09.248] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:13:10.158] [Ping] OK: 708.0ms
+[01:13:11.159] [Stream] FAIL: <urlopen error timed out> (Sequence 6)
+[01:13:11.159] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:13:11.657] [Ping] OK: 295.0ms
+[01:13:12.658] [Stream] FAIL: <urlopen error timed out> (Sequence 7)
+[01:13:12.658] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:13:13.028] [Ping] OK: 168.0ms
+[01:13:14.030] [Stream] FAIL: <urlopen error timed out> (Sequence 8)
+[01:13:14.030] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:13:14.735] [Ping] OK: 503.0ms
+[01:13:15.736] [Stream] FAIL: <urlopen error timed out> (Sequence 9)
+[01:13:15.736] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:13:16.166] [Ping] OK: 227.0ms
+[01:13:17.168] [Stream] FAIL: <urlopen error timed out> (Sequence 10)
+[01:13:17.168] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:13:18.090] [Ping] OK: 720.0ms
+[01:13:19.091] [Stream] FAIL: <urlopen error timed out> (Sequence 11)
+[01:13:19.091] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:13:19.657] [Ping] OK: 363.0ms
+[01:13:20.658] [Stream] FAIL: <urlopen error timed out> (Sequence 12)
+[01:13:20.658] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:13:21.493] [Ping] OK: 633.0ms
+[01:13:22.495] [Stream] FAIL: <urlopen error timed out> (Sequence 13)
+[01:13:22.495] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:13:23.312] [Ping] OK: 616.0ms
+[01:13:24.314] [Stream] FAIL: <urlopen error timed out> (Sequence 14)
+[01:13:24.314] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:13:24.864] [Ping] OK: 347.0ms
+[01:13:25.866] [Stream] FAIL: <urlopen error timed out> (Sequence 15)
+[01:13:25.866] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:13:26.165] [Ping] OK: 97.2ms
+[01:13:27.166] [Stream] FAIL: <urlopen error timed out> (Sequence 16)
+[01:13:27.167] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:13:27.693] [Ping] OK: 324.0ms
+[01:13:28.694] [Stream] FAIL: <urlopen error timed out> (Sequence 17)
+[01:13:28.694] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:13:29.370] [Ping] OK: 473.0ms
+[01:13:30.371] [Stream] FAIL: <urlopen error timed out> (Sequence 18)
+[01:13:30.371] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:13:30.806] [Ping] OK: 232.0ms
+[01:13:31.808] [Stream] FAIL: <urlopen error timed out> (Sequence 19)
+[01:13:31.808] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:13:32.502] [Ping] OK: 492.0ms
+[01:13:33.504] [Stream] FAIL: <urlopen error timed out> (Sequence 20)
+[01:13:33.504] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:13:34.075] [Ping] OK: 370.0ms
+[01:13:35.077] [Stream] FAIL: <urlopen error timed out> (Sequence 21)
+[01:13:35.077] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:13:35.397] [Ping] OK: 118.0ms
+[01:13:36.399] [Stream] FAIL: <urlopen error timed out> (Sequence 22)
+[01:13:36.399] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:13:36.971] [Ping] OK: 370.0ms
+[01:13:37.972] [Stream] FAIL: <urlopen error timed out> (Sequence 23)
+[01:13:37.972] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:13:38.418] [Ping] OK: 245.0ms
+[01:13:39.419] [Stream] FAIL: <urlopen error timed out> (Sequence 24)
+[01:13:39.419] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:13:39.951] [Ping] OK: 329.0ms
+[01:13:40.952] [Stream] FAIL: <urlopen error timed out> (Sequence 25)
+[01:13:40.952] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:13:41.480] [Ping] OK: 327.0ms
+[01:13:42.481] [Stream] FAIL: <urlopen error timed out> (Sequence 26)
+[01:13:42.482] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:13:42.923] [Ping] OK: 239.0ms
+[01:13:43.925] [Stream] FAIL: <urlopen error timed out> (Sequence 27)
+[01:13:43.925] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:13:44.535] [Ping] OK: 407.0ms
+[01:13:45.537] [Stream] FAIL: <urlopen error timed out> (Sequence 28)
+[01:13:45.537] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:13:45.951] [Ping] OK: 212.0ms
+[01:13:46.952] [Stream] FAIL: <urlopen error timed out> (Sequence 29)
+[01:13:46.952] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:13:47.354] [Ping] OK: 201.0ms
+[01:13:48.355] [Stream] FAIL: <urlopen error timed out> (Sequence 30)
+[01:13:48.356] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:13:48.925] [Ping] OK: 367.0ms
+[01:13:49.926] [Stream] FAIL: <urlopen error timed out> (Sequence 31)
+[01:13:49.926] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:13:50.824] [Ping] OK: 696.0ms
+[01:13:51.826] [Stream] FAIL: <urlopen error timed out> (Sequence 32)
+[01:13:51.826] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:13:52.206] [Ping] OK: 179.0ms
+[01:13:53.207] [Stream] FAIL: <urlopen error timed out> (Sequence 33)
+[01:13:53.207] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:13:53.737] [Ping] OK: 329.0ms
+[01:13:54.738] [Stream] FAIL: <urlopen error timed out> (Sequence 34)
+[01:13:54.739] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:13:55.418] [Ping] OK: 478.0ms
+[01:13:56.420] [Stream] FAIL: <urlopen error timed out> (Sequence 35)
+[01:13:56.420] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:13:57.010] [Ping] OK: 389.0ms
+[01:13:58.012] [Stream] FAIL: <urlopen error timed out> (Sequence 36)
+[01:13:58.012] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:13:58.536] [Ping] OK: 322.0ms
+[01:13:59.537] [Stream] FAIL: <urlopen error timed out> (Sequence 37)
+[01:13:59.537] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:13:59.954] [Ping] OK: 214.0ms
+[01:14:00.956] [Stream] FAIL: <urlopen error timed out> (Sequence 38)
+[01:14:00.956] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:01.533] [Ping] OK: 374.0ms
+[01:14:02.535] [Stream] FAIL: <urlopen error timed out> (Sequence 39)
+[01:14:02.535] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:02.944] [Ping] OK: 206.0ms
+[01:14:03.946] [Stream] FAIL: <urlopen error timed out> (Sequence 40)
+[01:14:03.946] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:04.391] [Ping] OK: 242.0ms
+[01:14:05.393] [Stream] FAIL: <urlopen error timed out> (Sequence 41)
+[01:14:05.394] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:05.868] [Ping] OK: 272.0ms
+[01:14:06.870] [Stream] FAIL: <urlopen error timed out> (Sequence 42)
+[01:14:06.870] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:07.318] [Ping] OK: 246.0ms
+[01:14:08.320] [Stream] FAIL: <urlopen error timed out> (Sequence 43)
+[01:14:08.320] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:08.732] [Ping] OK: 210.0ms
+[01:14:09.734] [Stream] FAIL: <urlopen error timed out> (Sequence 44)
+[01:14:09.734] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:10.299] [Ping] OK: 363.0ms
+[01:14:11.300] [Stream] FAIL: <urlopen error timed out> (Sequence 45)
+[01:14:11.301] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:11.749] [Ping] OK: 246.0ms
+[01:14:12.751] [Stream] FAIL: <urlopen error timed out> (Sequence 46)
+[01:14:12.751] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:13.066] [Ping] OK: 113.0ms
+[01:14:14.068] [Stream] FAIL: <urlopen error timed out> (Sequence 47)
+[01:14:14.068] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:14.498] [Ping] OK: 228.0ms
+[01:14:15.499] [Stream] FAIL: <urlopen error timed out> (Sequence 48)
+[01:14:15.499] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:15.829] [Ping] OK: 128.0ms
+[01:14:16.831] [Stream] FAIL: <urlopen error timed out> (Sequence 49)
+[01:14:16.831] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:17.260] [Ping] OK: 227.0ms
+[01:14:18.261] [Stream] FAIL: <urlopen error timed out> (Sequence 50)
+[01:14:18.261] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:18.615] [Ping] OK: 152.0ms
+[01:14:19.617] [Stream] FAIL: <urlopen error timed out> (Sequence 51)
+[01:14:19.617] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:20.104] [Ping] OK: 285.0ms
+[01:14:21.106] [Stream] FAIL: <urlopen error timed out> (Sequence 52)
+[01:14:21.106] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:21.581] [Ping] OK: 273.0ms
+[01:14:22.583] [Stream] FAIL: <urlopen error timed out> (Sequence 53)
+[01:14:22.583] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:22.909] [Ping] OK: 124.0ms
+[01:14:23.910] [Stream] FAIL: <urlopen error timed out> (Sequence 54)
+[01:14:23.910] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:24.457] [Ping] OK: 344.0ms
+[01:14:25.458] [Stream] FAIL: <urlopen error timed out> (Sequence 55)
+[01:14:25.458] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:26.113] [Ping] OK: 452.0ms
+[01:14:27.114] [Stream] FAIL: <urlopen error timed out> (Sequence 56)
+[01:14:27.114] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:27.492] [Ping] OK: 176.0ms
+[01:14:28.494] [Stream] FAIL: <urlopen error timed out> (Sequence 57)
+[01:14:28.494] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:28.976] [Ping] OK: 280.0ms
+[01:14:29.977] [Stream] FAIL: <urlopen error timed out> (Sequence 58)
+[01:14:29.977] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:30.475] [Ping] OK: 295.0ms
+[01:14:31.477] [Stream] FAIL: <urlopen error timed out> (Sequence 59)
+[01:14:31.477] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:31.896] [Ping] OK: 217.0ms
+[01:14:32.898] [Stream] FAIL: <urlopen error timed out> (Sequence 60)
+[01:14:32.898] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:33.458] [Ping] OK: 358.0ms
+[01:14:34.460] [Stream] FAIL: <urlopen error timed out> (Sequence 61)
+[01:14:34.460] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:34.908] [Ping] OK: 245.0ms
+[01:14:35.909] [Stream] FAIL: <urlopen error timed out> (Sequence 62)
+[01:14:35.909] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:36.253] [Ping] OK: 142.0ms
+[01:14:37.255] [Stream] FAIL: <urlopen error timed out> (Sequence 63)
+[01:14:37.255] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:37.653] [Ping] OK: 195.0ms
+[01:14:38.656] [Stream] FAIL: <urlopen error timed out> (Sequence 64)
+[01:14:38.656] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:39.165] [Ping] OK: 306.0ms
+[01:14:40.166] [Stream] FAIL: <urlopen error timed out> (Sequence 65)
+[01:14:40.167] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:40.637] [Ping] OK: 268.0ms
+[01:14:41.639] [Stream] FAIL: <urlopen error timed out> (Sequence 66)
+[01:14:41.639] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:42.133] [Ping] OK: 291.0ms
+[01:14:43.134] [Stream] FAIL: <urlopen error timed out> (Sequence 67)
+[01:14:43.134] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:44.337] [Ping] FAIL (Sequence 1)
+[01:14:45.339] [Stream] FAIL: <urlopen error timed out> (Sequence 68)
+[01:14:45.649] [Ping] OK: 108.0ms
+[01:14:46.651] [Stream] FAIL: <urlopen error timed out> (Sequence 69)
+[01:14:46.651] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:46.875] [Ping] OK: 21.1ms
+[01:14:47.877] [Stream] FAIL: <urlopen error timed out> (Sequence 70)
+[01:14:47.877] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:48.218] [Ping] OK: 138.0ms
+[01:14:49.218] [Stream] FAIL: <urlopen error timed out> (Sequence 71)
+[01:14:49.218] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:49.826] [Ping] OK: 406.0ms
+[01:14:50.829] [Stream] FAIL: <urlopen error timed out> (Sequence 72)
+[01:14:50.829] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:51.787] [Ping] OK: 756.0ms
+[01:14:52.789] [Stream] FAIL: <urlopen error timed out> (Sequence 73)
+[01:14:52.789] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:53.001] [Ping] OK: 9.4ms
+[01:14:54.003] [Stream] FAIL: <urlopen error timed out> (Sequence 74)
+[01:14:54.003] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:54.210] [Ping] OK: 4.9ms
+[01:14:55.212] [Stream] FAIL: <urlopen error timed out> (Sequence 75)
+[01:14:55.212] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:55.434] [Ping] OK: 20.6ms
+[01:14:56.435] [Stream] FAIL: <urlopen error timed out> (Sequence 76)
+[01:14:56.436] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:56.651] [Ping] OK: 13.1ms
+[01:14:57.653] [Stream] FAIL: <urlopen error timed out> (Sequence 77)
+[01:14:57.653] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:57.883] [Ping] OK: 27.9ms
+[01:14:58.885] [Stream] FAIL: <urlopen error timed out> (Sequence 78)
+[01:14:58.885] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:14:59.109] [Ping] OK: 22.0ms
+[01:15:00.111] [Stream] FAIL: <urlopen error timed out> (Sequence 79)
+[01:15:00.112] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:15:01.314] [Ping] FAIL (Sequence 1)
+[01:15:02.815] [Stream] FAIL: timed out (Sequence 80)
+[01:15:03.866] [Ping] OK: 850.0ms
+[01:15:04.868] [Stream] FAIL: <urlopen error timed out> (Sequence 81)
+[01:15:04.868] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:15:05.685] [Ping] OK: 614.0ms
+[01:15:06.687] [Stream] FAIL: <urlopen error timed out> (Sequence 82)
+[01:15:06.687] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:15:07.442] [Ping] OK: 553.0ms
+[01:15:08.529] [Stream] FAIL: timed out (Sequence 83)
+[01:15:08.529] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:15:09.731] [Ping] FAIL (Sequence 1)
+[01:15:11.117] [Stream] FAIL: timed out (Sequence 84)
+[01:15:11.794] [Ping] OK: 475.0ms
+[01:15:13.304] [Stream] FAIL: timed out (Sequence 85)
+[01:15:13.304] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:15:13.678] [Ping] OK: 173.0ms
+[01:15:15.257] [Stream] FAIL: timed out (Sequence 86)
+[01:15:15.257] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:15:16.459] [Ping] FAIL (Sequence 1)
+[01:15:18.415] [Stream] FAIL: timed out (Sequence 87)
+[01:15:19.013] [Ping] OK: 396.0ms
+[01:15:20.015] [Stream] FAIL: <urlopen error timed out> (Sequence 88)
+[01:15:20.015] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:15:20.429] [Ping] OK: 212.0ms
+[01:15:21.430] [Stream] FAIL: <urlopen error timed out> (Sequence 89)
+[01:15:21.430] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:15:21.875] [Ping] OK: 243.0ms
+[01:15:22.877] [Stream] FAIL: <urlopen error timed out> (Sequence 90)
+[01:15:22.877] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:15:23.424] [Ping] OK: 345.0ms
+[01:15:24.425] [Stream] FAIL: <urlopen error timed out> (Sequence 91)
+[01:15:24.425] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:15:24.953] [Ping] OK: 326.0ms
+[01:15:25.954] [Stream] FAIL: <urlopen error timed out> (Sequence 92)
+[01:15:25.954] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:15:27.157] [Ping] FAIL (Sequence 1)
+[01:15:28.159] [Stream] FAIL: <urlopen error timed out> (Sequence 93)
+[01:15:29.186] [Ping] OK: 826.0ms
+[01:15:30.188] [Stream] FAIL: <urlopen error timed out> (Sequence 94)
+[01:15:30.188] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:15:30.996] [Ping] OK: 606.0ms
+[01:15:31.997] [Stream] FAIL: <urlopen error timed out> (Sequence 95)
+[01:15:31.998] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:15:32.418] [Ping] OK: 217.0ms
+[01:15:33.420] [Stream] FAIL: <urlopen error timed out> (Sequence 96)
+[01:15:33.420] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:15:34.005] [Ping] OK: 383.0ms
+[01:15:35.007] [Stream] FAIL: <urlopen error timed out> (Sequence 97)
+[01:15:35.007] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:15:35.915] [Ping] OK: 706.0ms
+[01:15:36.917] [Stream] FAIL: <urlopen error timed out> (Sequence 98)
+[01:15:36.917] DIAGNOSTIC EVENT: Pings OK, but Stream Failed. The ESP32 is thermally throttled or the HTTP server crashed.
+[01:15:37.117] === DIAGNOSTIC COMPLETE ===
